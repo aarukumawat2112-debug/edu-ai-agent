@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-groq
+langchain-core
+groq
+PyPDF2
+python-docx
+gtts
+python-dotenv
